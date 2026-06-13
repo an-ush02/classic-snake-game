@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🐍 Pastel Snake </h1>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3>Score</h3>
+            <span id="score">0</span>
+        </div>
+
+        <div class="card">
+            <h3>High Score</h3>
+            <span id="highScore">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Speed</h3>
+            <span id="speed">1x</span>
+        </div>
+
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <div class="buttons">
+        <button id="restart">Restart</button>
+        <button id="pause">Pause</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
